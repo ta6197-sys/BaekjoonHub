@@ -4,15 +4,13 @@
 
 n, m = map(int, input().split())
 arr = [list(map(int, input().split())) for _ in range(n)]
-a = 0
+a = max(map(max, arr))
 x, y = 0, 0
 
 for i in range(n):
   for j in range(m):
-    if arr[i][j] > a:
-      a = arr[i][j]
-      x, y = i, j
-
-print(a)
-print(x + 1, y + 1)
+    if arr[i][j] == a:
+      print(a)
+      print(i + 1, j + 1)
+      exit()
 
