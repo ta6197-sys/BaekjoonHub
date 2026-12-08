@@ -13,4 +13,3 @@ for i in range(n):
       print(a)
       print(i + 1, j + 1)
       exit()
-
