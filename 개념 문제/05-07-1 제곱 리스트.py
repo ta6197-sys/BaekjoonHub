@@ -3,5 +3,5 @@
 # 통과: 2026-12-08
 
 
-i = [x * x for x in range(1, int(input())+1)]
+i = [x * x for x in range(1, int(input()) + 1)]
 print(i)
