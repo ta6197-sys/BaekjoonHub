@@ -2,6 +2,6 @@
 # 정수 N이 주어집니다. 1부터 N까지 각 수의 제곱을 컴프리헨션으로 만들어 `print(리스트)` 하세요.
 # 통과: 2026-12-08
 
-n = int(input())
-i = [x * x for x in range(1, n+1)]
+
+i = [x * x for x in range(1, int(input())+1)]
 print(i)
