@@ -5,7 +5,7 @@
 n, m = map(int, input().split())
 arr = [list(map(int, input().split())) for _ in range(n)]
 a = max(map(max, arr))
-x, y = 0, 0
+
 
 for i in range(n):
   for j in range(m):
